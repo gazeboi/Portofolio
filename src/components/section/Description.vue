@@ -10,7 +10,7 @@ import { defineProps } from 'vue';
                 <div class="row">
                     <div class="col-md-4 d-flex flex-column justify-content-center align-items-center">
                         <div class="w-75 overflow-hidden d-flex justify-content-center align-items-end shadow my-5" style="width:100px;aspect-ratio:4/5;">
-                            <img src="/public/me/profile.jpeg" class="img-cover">
+                            <img src="/me/profile.jpeg" class="img-cover">
                         </div>
                     </div>
                     <div class="col-12 col-md-8 ps-4 ps-md-4 pe-md-5 py-4 d-flex flex-column justify-content-center text-dark position-relative">

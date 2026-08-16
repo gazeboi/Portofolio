@@ -9,7 +9,7 @@ import ButtonStyle from '../mini/ButtonStyle.vue'
         <div class="row" id="top-component">
             <div class="col-md-6" id="top-right-component">
                 <div class="d-flex justify-content-center align-items-end">
-                    <img src="/public/me/profile.jpeg" class="w-75 rounded-circle">
+                    <img src="/me/profile.jpeg" class="w-75 rounded-circle">
                 </div>
             </div>
             <div class="col-md-6 d-flex justify-content-center justify-content-md-start align-items-center" id="top-left-component">
